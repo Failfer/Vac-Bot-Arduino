@@ -24,7 +24,13 @@ void loop() {
     
   }
   
+  delay(400); // arbitrary wait time betweeb ultrasonic distance checks
+  get_ultrasonic_distance();
 
+  if(cm < max_closeness_allowed){
+    rotate_bot();
+    
+  }
 }
 
 
