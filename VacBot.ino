@@ -6,7 +6,6 @@ long cm; // cm is a global variable that's updated in the get_ultrasonic_distanc
 int max_closeness_allowed = 10; //placeholder 10 cm as the closest distance, will likely decrease number later
 //
 
-
 void setup() {
   // put your setup code here, to run once:
   Serial.begin(9600);
@@ -58,4 +57,6 @@ return ms / 29 /2; // divide by 2 since sound waves have to go to and from the o
 void rotate_bot(){
   //run code that makes it rotate a random amount and then continue moving forward
   //just placeholder for now to show logic of this 
+
+return ms / 29 /2; // divide by 2 since sound waves have to go to and from the object it hits to return 
 }
